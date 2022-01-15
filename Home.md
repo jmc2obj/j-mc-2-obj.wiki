@@ -14,3 +14,4 @@ For a more in-depth explanation, I recommend reading the wikipedia page for it: 
 
 Here's some quick links to get you started:
 
+* [Getting Started guide](https://github.com/jmc2obj/j-mc-2-obj/wiki/Getting-started)
