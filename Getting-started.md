@@ -31,4 +31,4 @@ And you're done! You can now import your OBJ file into whatever 3D software you'
 
 ## Useful links ##
 
-If you'd like to know some of the more in-depth options of the software, check out these links:
+If you'd like to know some of the more in-depth options of the software, check out the [Options](https://github.com/jmc2obj/j-mc-2-obj/wiki/Options) page!
