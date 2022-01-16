@@ -76,7 +76,7 @@ Here is where we can set all the export options for the Obj model.
 * Optimize mesh - Optimizes the mesh within the Obj file. For example: On a large flat part of the map, instead of having a polygon for each individual grass block, jMC2Obj will dissolve polygons on faces to save on polygon count. Makes your 3D application run better for large areas.
 * Do not allow duplicate vertexes - Combines any close vertexes into one to avoid duplicates, and keeps a manifold mesh. A mesh is considered manifold if it is completely closed, and the UV map can correctly be flattened.
 * Export threads - Specify how many CPU Threads for jMC2Obj to use for exporting. Recommended to set this to 1 less than the number of cores your CPU has. Note: More threads use more RAM.
-* Use the last save location and name? - Will name the Obj file the same as the Minecraft world, and export the file to the save location.
+* Use the last save location and name? - Won't ask where to export the obj file, exports to the last exported name and location.
 
 ***
 
