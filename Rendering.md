@@ -1,6 +1,6 @@
 # How do I make a render? #
 
-Good question! While this isn't a rendering software, it'd be nice to at least offer a starting point for those that would like to use this to get their world models for rendering! Here's some quick steps for a couple different popular 3D Rendering software. More guides will be added here for different methods as well, as add-ons come and go over time, so it's useful to know how to do some of this without relying on them! For the time being though, we'll go over the easiest methods.
+Good question! While JMC isn't a rendering software, it'd be nice to at least offer a starting point for those that would like to use this to get their world models for rendering! Here are some quick steps for a couple of different popular 3D Rendering software. More guides will be added here for different methods as well, as add-ons come and go over time, so it's useful to know how to do some of this without relying on them! For the time being though, we'll go over the easiest methods.
 
 ## Blender Quick Guide ##
 
@@ -14,9 +14,9 @@ They have a few tutorials for using MCPrep, but I'll include a small bit of info
 
 Then you'll actually want to export your world. Check the [Getting started guide](https://github.com/jmc2obj/j-mc-2-obj/wiki/Getting-started) for all the info on doing so!
 
-Now we'll get into how to get this all setup and rendered quickly with Blender!
+Now we'll get into how to get this all set up and rendered quickly with Blender!
 
-1. Open Blender, and press "A" to select all of the default start objects, and press "Delete" on your keyboard to delete them.
+1. Open Blender, press "A" to select all of the default start objects, and press "Delete" on your keyboard to delete them.
 2. In the top-left, go to "Edit" > "Preferences..."
 3. We need to add the MCPrep add-on to Blender, so click "Add-ons" on the left pane.
 4. Click "Install..." on the top right, and navigate to where you downloaded MCPrep.
