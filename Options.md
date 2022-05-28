@@ -24,9 +24,9 @@ Probably something you've asked a lot if you've used this for a bit. Well don't 
 ***
 ## Export Settings ##
 
-Here's what the options on Export window do:
+Here's what the options on the Export window do:
 
-![](https://imgur.com/LkWJBKV.jpg)
+![image](https://user-images.githubusercontent.com/20019071/170824996-b9435680-ebe6-4dbd-a3f0-1895a151aece.png)
 
 ### Offset ###
 
@@ -64,18 +64,35 @@ You can tell jMC2Obj to export a specific model for the clouds. By default this 
 Here is where we can set all the export options for the Obj model.
 
 * Select blocks to export - Specify which blocks you would like to export. You can exclude specific ones here if you'd like, or if you add blocks, enable them here.
-* Render unknown blocks - Exports an object for any unknown blocks.
+
+* Render unknown blocks - Exports an object for any unknown blocks as pink squares.
+
 * Render world sides & bottom - Will render the side of blocks that are at the edge of the selected area. Makes it so that the borders are not see-through.
-* Render biomes - Renders blocks with specific biomes in the selected area. Usually this just pertains to the grass color, as Minecraft changes that depending on which biome you are in.
+
+* Render biomes - Renders blocks with specific biomes in the selected area. Usually, this just pertains to the grass color, as Minecraft changes that depending on which biome you are in.
+
 * Render entities - Renders any entities in the selected area. Chests, Players, Mobs, Minecarts, etc. [Here's a full list for the entities in Minecraft that jMC2Obj will export](https://minecraft.fandom.com/wiki/Entity#Types_of_entities)
-* Convert all ore blocks to stone - Converts any ore to instead render as a stone block.
-* Occlude different adjacent materials - (Unsure, please add description!)
-* Create a separate object for each chunk - Renders and separates different objects for chunks in the selected area.
-* Create a separate object for each block - Renders and creates a single object for every block in the selected area. **WARNING** - This will be very slow, and make a very large file, so I recommend only using this for small and specific sections!!
+
+* Convert all ore blocks to stone - Converts any ore block to stone instead.
+
+* Create a separate object for each material - Will split the map up to its individual parts based on their materials
+   * Occlude different adjacent materials - Will remove all connected faces that are blocked by another block/material.
+
+* Create a separate object for each chunk - Will separate each mesh into their respected chunk, this setting will work cohesively with the previous two settings. As of #117
+
+* Create a separate object for each block - Will create each and every block separate. **Warning!** This creates HUGE file sizes, if used in wide-area might cause JMC2OBJ to crash, please read the command line settings to avoid this. (TBD)
+   * Occlude adjacent blocks - Will remove connected faces of adjacent blocks. Very suggested if you wish to lower the load time and file size.
+
+* Allow block model randomization - Enables simular behaviour as seen in Minecraft that allows for texture rotation randomisation. This setting doesn't disable/enable block randomisation in config.
+
 * Add double sided faces for backface culling - Creates faces for both sides of all objects. This is useful if you need your software to be able to render both sides of a block, and not cull the back-facing normal.
+
 * Optimize mesh - Optimizes the mesh within the Obj file. For example: On a large flat part of the map, instead of having a polygon for each individual grass block, jMC2Obj will dissolve polygons on faces to save on polygon count. Makes your 3D application run better for large areas.
+
 * Do not allow duplicate vertexes - Combines any close vertexes into one to avoid duplicates, and keeps a manifold mesh. A mesh is considered manifold if it is completely closed, and the UV map can correctly be flattened.
+
 * Export threads - Specify how many CPU Threads for jMC2Obj to use for exporting. Recommended to set this to 1 less than the number of cores your CPU has. Note: More threads use more RAM.
+
 * Use the last save location and name? - Won't ask where to export the obj file, exports to the last exported name and location.
 
 ***
