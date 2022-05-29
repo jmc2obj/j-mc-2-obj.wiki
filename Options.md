@@ -4,7 +4,7 @@ Probably something you've asked a lot if you've used this for a bit. Well don't 
 
 ## Main jMC2Obj Window ##
 
-![](https://imgur.com/rzALn5h.jpg)
+![image](https://user-images.githubusercontent.com/3161587/170879188-f35001f2-3a5d-42eb-83ae-7662226f069e.png)
 
 * "..." - Browse for the Minecraft save directory
 * "Load" - Load the world Minecraft save
@@ -71,19 +71,19 @@ Here is where we can set all the export options for the Obj model.
 
 * Render biomes - Renders blocks with specific biomes in the selected area. Usually, this just pertains to the grass color, as Minecraft changes that depending on which biome you are in.
 
-* Render entities - Renders any entities in the selected area. Chests, Players, Mobs, Minecarts, etc. [Here's a full list for the entities in Minecraft that jMC2Obj will export](https://minecraft.fandom.com/wiki/Entity#Types_of_entities)
+* Render entities - Renders any entities in the selected area. Currently supported: Minecarts, Boats, Item Frames (with maps), Armour stands, Paintings, Slimes, Pigs, Sheep, Cows, Chickens & Squids.
 
 * Convert all ore blocks to stone - Converts any ore block to stone instead.
 
 * Create a separate object for each material - Will split the map up to its individual parts based on their materials
-   * Occlude different adjacent materials - Will remove all connected faces that are blocked by another block/material.
+   * Occlude different adjacent materials - Will remove all faces on blocks that are bordering another block with a different material.
 
-* Create a separate object for each chunk - Will separate each mesh into their respected chunk, this setting will work cohesively with the previous two settings. As of #117
+* Create a separate object for each chunk - Will export a separate object/mesh for each chunk, this setting will work cohesively with the previous two settings. As of #117
 
-* Create a separate object for each block - Will create each and every block separate. **Warning!** This creates HUGE file sizes, if used in wide-area might cause JMC2OBJ to crash, please read the command line settings to avoid this. (TBD)
-   * Occlude adjacent blocks - Will remove connected faces of adjacent blocks. Very suggested if you wish to lower the load time and file size.
+* Create a separate object for each block - Will export each and every block as separate objects/meshes. **Warning!** This creates HUGE file sizes, if used in wide-area might cause JMC2OBJ to crash, please read the command line settings to avoid this. (TBD)
+   * Occlude adjacent blocks - Will remove faces between adjacent blocks. Very much recommended if you don't need the full block models and wish to lower the load time and file size.
 
-* Allow block model randomization - Enables simular behaviour as seen in Minecraft that allows for texture rotation randomisation. This setting doesn't disable/enable block randomisation in config.
+* Allow block model randomization - Enables similar behaviour as seen in Minecraft that allows for texture rotation randomisation. This setting doesn't disable/enable block randomisation in config.
 
 * Add double sided faces for backface culling - Creates faces for both sides of all objects. This is useful if you need your software to be able to render both sides of a block, and not cull the back-facing normal.
 
@@ -100,7 +100,7 @@ Here is where we can set all the export options for the Obj model.
 
 ## Settings ##
 
-![](https://imgur.com/WfKje8H.jpg)
+![image](https://user-images.githubusercontent.com/3161587/170881088-4323b0ff-d82c-4f3e-ba65-e7cee14a5708.png)
 
 Here we can specify the in-application settings.
 
@@ -116,6 +116,7 @@ Here we can specify the in-application settings.
 
 * Restore to factory settings - Restores the program as it was.
 * Restart program - Self explanatory.
+* Reload configs - Reloads all conf files and resource packs.
 
 ***
 
