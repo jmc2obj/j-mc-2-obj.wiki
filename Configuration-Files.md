@@ -20,6 +20,8 @@ The elements that can be defined in the `<block>` element can depend on the mode
 
 * `<waterlogged>` - `true` or `false`, default `false`. Some blocks are 'waterlogged' in game but do not save this in their blockstate, set waterlogged to true to make the block act waterlogged when this tag is missing.
 
+* `<ore>` - Specifies a block ID that this block will be changed into if the convert ores option is enabled.
+
 ## Mesh model
 The `Mesh` model is one of the most customisable models, it allows loading in a custom obj file to use as the model but there are many options that you can apply to modify which obj is chosen and how it is transformed. This is achieved by nesting various `<mesh>` elements in the block definition.
 
