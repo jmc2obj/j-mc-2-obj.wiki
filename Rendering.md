@@ -43,3 +43,20 @@ For more advanced rendering you will need to convert the basic materials into th
 
 * If you are missing the OBJ import option then go to "Windows" > "Settings/preferences" > "Plug-in Manager" and search OBJ, a option called OBJExporter should appear and click "Loaded" and "Auto load".
 * Alternatively you can skip the project set up and just import the file, if you are missing textures go to "Windows" > "General Editors" > "File path editor", select everything, press "Repath" on the bottom left, select two checkboxes and set the search path to where ever JMC exported the tex folder. This method also works but is not optimum.
+
+_Guide written for Maya 2023_
+
+## Cinema 4D Quick Guide ##
+
+Please follow the [Getting started guide](https://github.com/jmc2obj/j-mc-2-obj/wiki/Getting-started)
+
+_**The setup**_
+1. Put the exported Tex, Obj and MTL into one folder.
+2. Start a new c4d scene.
+3. You need to save a clean C4D file in the same place the obj and Tex folders are, this is **very** important... Your textures won't work otherwise.
+4. Import the OBJ file with the Blender preset for best compatibility.
+5. Disable texture filtering by selecting all textures and setting the sampling to "None"
+
+You are ready to render!
+_Guide written for Cinema 4D 2023_
+
