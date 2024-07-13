@@ -1,6 +1,9 @@
 # blocks.conf
-## Block definition
+## File info
 This xml file defines all of the blocks that jmc2obj can export and what models they will use.
+By default jmc2obj ships with the one `blocks.conf` file but it will search for and load any `blocks-*.conf` files in the conf directory. This allows you to create a separate conf file per mod to define just the blocks in that mod for example.
+
+## Block definition
 Each block is defined within a `<block>` element which has an `id` and `name` attribue along with a number of sub elements. `id` is the minecraft block id that this definition will apply to and `name` is the human readable name of the block.
 
 For example the stone definition starts with `<block id="minecraft:stone" name="Stone">`
