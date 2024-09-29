@@ -30,9 +30,9 @@ The `Mesh` model is one of the most customisable models, it allows loading in a 
 
 ### Basics
 
-The simplest case is just a single obj file: `<mesh>models/bell.obj</mesh>` which will just place the entire obj model where the block is.
+The simplest case is just a single obj file: `<mesh>models/bell.obj</mesh>` which will just place the first object in the obj model where the block is.
 
-If the obj file conains multiple separate objects, you can specify a single object to use by giving the name after a #. For example, the chest.obj has 3 objects in it: chest, chest_left and chest_right. The right half of the chest can be used with `<mesh>models/chest.obj#chest_right</mesh>`
+If the obj file conains multiple separate objects, you should specify a which object to use by giving the name after a #. For example, the chest.obj has 3 objects in it: chest, chest_left and chest_right. The right half of the chest can be used with `<mesh>models/chest.obj#chest_right</mesh>`
 
 `<mesh>` elements can be added inside other `<mesh>` elements to create a tree structure of elements that will be added. A simple tree that will add both the base(pot) and the cactus objects from flowerpot.obj would look like this: 
 
